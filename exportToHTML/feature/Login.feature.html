@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>Login.feature</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Login.feature</font>
+</center></td></tr></table>
+<pre>
+<span class="s1">Feature</span><span class="s0">: </span><span class="s2">VSIS Login</span>
+
+  <span class="s1">Scenario</span><span class="s0">: </span><span class="s2">Try Digital login</span>
+    <span class="s1">Given </span><span class="s2">the user navigate to the &quot;https://mygovid.gov.az/auth/with-pin&quot;</span>
+    <span class="s1">When </span><span class="s2">the user fill the &quot;</span><span class="s0">&lt;username&gt;</span><span class="s2">&quot;</span>
+    <span class="s1">And </span><span class="s2">the user create a new &quot;</span><span class="s0">&lt;password&gt;</span><span class="s2">&quot;</span>
+    <span class="s1">And </span><span class="s2">user click the signUpBtn</span>
+    <span class="s1">Then </span><span class="s2">Verify the errorMsj text is &quot;</span><span class="s0">&lt;error messages&gt;</span><span class="s2">&quot;</span>
+
+</pre>
+</body>
+</html>
